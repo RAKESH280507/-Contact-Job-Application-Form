@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact / Job Application Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Contact Form</h2>
+
+    <form onsubmit="return validateForm()">
+        <input type="text" id="name" placeholder="Your Name">
+        <span id="nameError" class="error"></span>
+
+        <input type="email" id="email" placeholder="Your Email">
+        <span id="emailError" class="error"></span>
+
+        <input type="text" id="phone" placeholder="Your Phone Number">
+        <span id="phoneError" class="error"></span>
+
+        <textarea id="message" placeholder="Your Message"></textarea>
+        <span id="messageError" class="error"></span>
+
+        <button type="submit">Submit</button>
+        <p id="successMsg" class="success"></p>
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
